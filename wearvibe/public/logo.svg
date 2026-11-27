@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none">
+  <!-- WearVibe Crown/W Logo -->
+  <g stroke="#0A0A0A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left V -->
+    <polyline points="20,60 60,120 100,60" />
+    <!-- Right V -->
+    <polyline points="100,60 140,120 180,60" />
+    <!-- Left peak -->
+    <line x1="20" y1="60" x2="40" y2="20" />
+    <!-- Right peak -->
+    <line x1="180" y1="60" x2="160" y2="20" />
+    <!-- Center peak -->
+    <line x1="100" y1="60" x2="100" y2="30" />
+    <!-- Cross lines for W effect -->
+    <line x1="40" y1="90" x2="80" y2="90" />
+    <line x1="120" y1="90" x2="160" y2="90" />
+  </g>
+  <!-- Brand Text -->
+  <text x="100" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="18" fill="#0A0A0A" letter-spacing="6">WEARVIBE</text>
+</svg>

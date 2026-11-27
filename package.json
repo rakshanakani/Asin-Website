@@ -1,0 +1,9 @@
+{
+  "name": "wearvibe-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix wearvibe run dev",
+    "build": "npm --prefix wearvibe run build",
+    "preview": "npm --prefix wearvibe run preview"
+  }
+}
